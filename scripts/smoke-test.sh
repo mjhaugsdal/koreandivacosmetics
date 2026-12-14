@@ -6,6 +6,7 @@ root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 required=(
   "$root/index.html"
   "$root/styles.css"
+  "$root/script.js"
   "$root/CNAME"
 )
 
@@ -23,4 +24,3 @@ if [[ "$count" -lt 12 ]]; then
 fi
 
 echo "Smoke test OK: filer og bilder er på plass."
-
